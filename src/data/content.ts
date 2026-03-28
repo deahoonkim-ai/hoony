@@ -75,5 +75,6 @@ export const navLinks = [
   { label: '홈', href: '#hero' },
   { label: '기술', href: '#skills' },
   { label: '프로젝트', href: '#projects' },
+  { label: '블로그', href: '/blog' },
   { label: '연락처', href: '#contact' },
 ];
